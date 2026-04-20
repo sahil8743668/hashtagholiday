@@ -1,0 +1,53 @@
+[
+  {
+    "id": "1774949788651",
+    "email": "aastik@last2braincells.com",
+    "password": "$2b$10$J9TdNIXmXWU52wJUsGYq4OiTJNTVr7OUSi5LwotB1Dz0Yq5XT7gcW",
+    "name": "asdasd",
+    "role": "user"
+  },
+  {
+    "id": "admin-1",
+    "email": "admin@hashtagholidays.com",
+    "password": "$2b$10$2nX8KXmxfGFoNBmuY7S0VOtaGzplkDmoMjQGjEoolRRTeYePZ8q9y",
+    "name": "Admin User",
+    "role": "admin",
+    "stats": {
+      "tripsTaken": 15,
+      "destinations": 10,
+      "loyaltyPoints": 5000
+    },
+    "activity": [
+      {
+        "title": "Lead Deleted",
+        "date": "2026-04-17T20:27:49.529Z",
+        "desc": "Removed lead: sahil "
+      },
+      {
+        "title": "Profile Updated",
+        "date": "2026-04-17T20:12:11.948Z",
+        "desc": "Account settings were updated"
+      },
+      {
+        "title": "Profile Updated",
+        "date": "2026-04-17T20:12:08.671Z",
+        "desc": "Account settings were updated"
+      },
+      {
+        "title": "Profile Updated",
+        "date": "2026-04-17T20:12:04.269Z",
+        "desc": "Account settings were updated"
+      },
+      {
+        "title": "Lead Updated",
+        "date": "2026-04-17T20:10:59.177Z",
+        "desc": "Status of sahil  changed to converted"
+      },
+      {
+        "title": "Lead Created",
+        "date": "2026-04-17T20:04:04.416Z",
+        "desc": "Added new lead: sahil "
+      }
+    ]
+  }
+]

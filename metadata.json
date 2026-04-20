@@ -1,0 +1,7 @@
+{
+  "name": "Hashtag Holidays",
+  "description": "A high-performance, AI-driven premium travel platform for luxury and offbeat experiences across India and the globe.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

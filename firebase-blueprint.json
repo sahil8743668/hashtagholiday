@@ -1,0 +1,52 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "Comprehensive user profile data including stats, settings, and activity logs.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "The unique Firebase UID for the user."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "The user's registered email address."
+        },
+        "name": {
+          "type": "string",
+          "description": "The user's display name."
+        },
+        "role": {
+          "type": "string",
+          "enum": ["admin", "travel-expert", "user"],
+          "description": "The authorization role assigned to the user."
+        },
+        "stats": {
+          "type": "object",
+          "description": "Aggregated travel statistics for the user."
+        },
+        "settings": {
+          "type": "object",
+          "description": "User-specific application preferences."
+        },
+        "activity": {
+          "type": "array",
+          "description": "A chronological feed of user-driven events."
+        },
+        "paymentMethods": {
+          "type": "array",
+          "description": "Encrypted or tokenized payment references (mock for current implementation)."
+        }
+      },
+      "required": ["id", "email", "name"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Primary user profile storage accessible by the owner."
+    }
+  }
+}
